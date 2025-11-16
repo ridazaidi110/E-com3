@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Leather Jacket",
+    "price": 899.99,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1200&q=80"
+    ],
+    "description": "Handcrafted premium leather jacket with exquisite detailing. Made from the finest Italian leather, this timeless piece combines luxury and durability.",
+    "category": "Fashion"
+  },
+  {
+    "id": 2,
+    "name": "Designer Sunglasses",
+    "price": 349.99,
+    "images": [
+      "https://images.unsplash.com/photo-1572635196237-14b3f2817f54?w=1200&q=80",
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=1200&q=80",
+      "https://images.unsplash.com/photo-1556306535-0f09a537f0a3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=1200&q=80"
+    ],
+    "description": "Luxury designer sunglasses with UV400 protection. Featuring premium acetate frames and polarized lenses for ultimate style and protection.",
+    "category": "Accessories"
+  },
+  {
+    "id": 3,
+    "name": "Swiss Watch Collection",
+    "price": 2499.99,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80",
+      "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1200&q=80",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=1200&q=80"
+    ],
+    "description": "Swiss-made luxury timepiece with automatic movement. Features sapphire crystal, water resistance, and a handcrafted leather strap.",
+    "category": "Accessories"
+  },
+  {
+    "id": 4,
+    "name": "Cashmere Scarf",
+    "price": 199.99,
+    "images": [
+      "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=1200&q=80",
+      "https://images.unsplash.com/photo-1601925260368-ae2f83d5e8e5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1200&q=80",
+      "https://images.unsplash.com/photo-1601925260368-ae2f83d5e8e5?w=1200&q=80"
+    ],
+    "description": "Ultra-soft 100% cashmere scarf from the finest Mongolian cashmere. Lightweight yet incredibly warm, perfect for any season.",
+    "category": "Fashion"
+  },
+  {
+    "id": 5,
+    "name": "Premium Sneakers",
+    "price": 599.99,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=1200&q=80",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=1200&q=80"
+    ],
+    "description": "Limited edition premium sneakers with Italian leather and handcrafted details. Comfort meets luxury in every step.",
+    "category": "Footwear"
+  },
+  {
+    "id": 6,
+    "name": "Designer Handbag",
+    "price": 1299.99,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=1200&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=1200&q=80"
+    ],
+    "description": "Iconic designer handbag crafted from premium leather. Features gold-tone hardware and spacious interior with multiple compartments.",
+    "category": "Accessories"
+  },
+  {
+    "id": 7,
+    "name": "Silk Blouse",
+    "price": 449.99,
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80"
+    ],
+    "description": "Elegant 100% silk blouse with delicate details. Perfect for both professional and evening occasions.",
+    "category": "Fashion"
+  },
+  {
+    "id": 8,
+    "name": "Leather Boots",
+    "price": 799.99,
+    "images": [
+      "https://images.unsplash.com/photo-1608256246200-53bd35f37f09?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1608256246200-53bd35f37f09?w=1200&q=80"
+    ],
+    "description": "Handcrafted leather boots with premium construction. Durable, comfortable, and stylish for any occasion.",
+    "category": "Footwear"
+  },
+  {
+    "id": 9,
+    "name": "Gold Necklace",
+    "price": 1599.99,
+    "images": [
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1200&q=80",
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1200&q=80"
+    ],
+    "description": "18K gold necklace with intricate design. A statement piece that adds elegance to any outfit.",
+    "category": "Jewelry"
+  },
+  {
+    "id": 10,
+    "name": "Wool Coat",
+    "price": 699.99,
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80"
+    ],
+    "description": "Classic wool coat with modern tailoring. Made from premium merino wool for warmth and style.",
+    "category": "Fashion"
+  },
+  {
+    "id": 11,
+    "name": "Designer Belt",
+    "price": 299.99,
+    "images": [
+      "https://images.unsplash.com/photo-1624222247344-550fb60583fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1624222247344-550fb60583fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1624222247344-550fb60583fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1624222247344-550fb60583fd?w=1200&q=80"
+    ],
+    "description": "Premium leather belt with gold-tone buckle. Classic design that complements any outfit.",
+    "category": "Accessories"
+  },
+  {
+    "id": 12,
+    "name": "Silk Dress",
+    "price": 899.99,
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80"
+    ],
+    "description": "Elegant silk evening dress with flowing silhouette. Perfect for special occasions and red carpet events.",
+    "category": "Fashion"
+  },
+  {
+    "id": 13,
+    "name": "Leather Wallet",
+    "price": 199.99,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=1200&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=1200&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=1200&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=1200&q=80"
+    ],
+    "description": "Premium Italian leather wallet with RFID blocking technology. Slim design with multiple card slots.",
+    "category": "Accessories"
+  },
+  {
+    "id": 14,
+    "name": "Diamond Ring",
+    "price": 3499.99,
+    "images": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1200&q=80",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1200&q=80",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80"
+    ],
+    "description": "Exquisite diamond ring with platinum setting. Certified conflict-free diamonds of exceptional quality.",
+    "category": "Jewelry"
+  },
+  {
+    "id": 15,
+    "name": "Denim Jacket",
+    "price": 399.99,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=1200&q=80"
+    ],
+    "description": "Premium denim jacket with vintage wash. Classic design with modern fit and premium hardware.",
+    "category": "Fashion"
+  },
+  {
+    "id": 16,
+    "name": "Running Shoes",
+    "price": 249.99,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=1200&q=80",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=1200&q=80"
+    ],
+    "description": "High-performance running shoes with advanced cushioning technology. Lightweight and breathable for maximum comfort.",
+    "category": "Footwear"
+  },
+  {
+    "id": 17,
+    "name": "Leather Gloves",
+    "price": 149.99,
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83d5e8e5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1601925260368-ae2f83d5e8e5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1601925260368-ae2f83d5e8e5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1601925260368-ae2f83d5e8e5?w=1200&q=80"
+    ],
+    "description": "Premium leather gloves with cashmere lining. Perfect for cold weather with elegant styling.",
+    "category": "Accessories"
+  },
+  {
+    "id": 18,
+    "name": "Evening Gown",
+    "price": 1299.99,
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80"
+    ],
+    "description": "Stunning evening gown with intricate beading and flowing fabric. A show-stopping piece for special events.",
+    "category": "Fashion"
+  },
+  {
+    "id": 19,
+    "name": "Smart Watch",
+    "price": 599.99,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=80",
+      "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1200&q=80",
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=1200&q=80"
+    ],
+    "description": "Premium smartwatch with health tracking, notifications, and premium design. Seamlessly blends technology with luxury.",
+    "category": "Electronics"
+  },
+  {
+    "id": 20,
+    "name": "Pearl Earrings",
+    "price": 799.99,
+    "images": [
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1200&q=80",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=1200&q=80"
+    ],
+    "description": "Classic pearl earrings with 18K gold settings. Timeless elegance that never goes out of style.",
+    "category": "Jewelry"
+  },
+  {
+    "id": 21,
+    "name": "Trench Coat",
+    "price": 799.99,
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80"
+    ],
+    "description": "Classic trench coat with modern tailoring. Water-resistant fabric with timeless design.",
+    "category": "Fashion"
+  },
+  {
+    "id": 22,
+    "name": "Backpack",
+    "price": 449.99,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=1200&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=1200&q=80"
+    ],
+    "description": "Premium leather backpack with laptop compartment. Stylish and functional for everyday use.",
+    "category": "Accessories"
+  },
+  {
+    "id": 23,
+    "name": "High Heels",
+    "price": 549.99,
+    "images": [
+      "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1608256246200-53bd35f37f09?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1608256246200-53bd35f37f09?w=1200&q=80"
+    ],
+    "description": "Elegant high heels with premium leather and comfortable padding. Perfect for evening events.",
+    "category": "Footwear"
+  },
+  {
+    "id": 24,
+    "name": "Silver Bracelet",
+    "price": 499.99,
+    "images": [
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=1200&q=80"
+    ],
+    "description": "Sterling silver bracelet with intricate design. Handcrafted with attention to detail.",
+    "category": "Jewelry"
+  },
+  {
+    "id": 25,
+    "name": "Blazer",
+    "price": 599.99,
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1200&q=80",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1200&q=80",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200&q=80"
+    ],
+    "description": "Tailored blazer with premium fabric. Perfect fit for professional and casual occasions.",
+    "category": "Fashion"
+  }
+]
+
