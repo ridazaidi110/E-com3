@@ -1,5 +1,4 @@
 import { useState, useMemo } from 'react';
-import { motion } from 'framer-motion';
 import BookCard from '../components/BookCard';
 import booksData from '../data/books.json';
 
@@ -22,29 +21,20 @@ const Books = () => {
   }, [searchTerm, selectedCategory]);
 
   return (
-    <div className="min-h-screen pt-20 bg-white dark:bg-black">
+    <div className="min-h-screen pt-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="text-center mb-12"
-        >
-          <h1 className="text-5xl md:text-6xl font-bold mb-4 text-gray-900 dark:text-white">
+        <div className="text-center mb-12">
+          <h1 className="text-5xl md:text-6xl font-bold mb-4 text-gray-900">
             Our Book Collection
           </h1>
-          <p className="text-lg text-gray-600 dark:text-gray-400">
+          <p className="text-lg text-gray-600">
             Discover books from fiction to study guides
           </p>
-        </motion.div>
+        </div>
 
         {/* Search and Filters */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.1 }}
-          className="mb-12"
-        >
+        <div className="mb-12">
           <div className="flex flex-col md:flex-row gap-4 mb-6">
             {/* Search Bar */}
             <div className="flex-1 relative">
@@ -53,7 +43,7 @@ const Books = () => {
                 placeholder="Search books by title, author, or description..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full px-6 py-4 bg-gray-100 dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold-500 dark:focus:ring-gold-400 text-gray-900 dark:text-white"
+                className="w-full px-6 py-4 bg-gray-100 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold-500 text-gray-900"
               />
               <svg
                 className="absolute right-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400"
@@ -74,49 +64,40 @@ const Books = () => {
           {/* Category Filters */}
           <div className="flex flex-wrap gap-3">
             {categories.map((category) => (
-              <motion.button
+              <button
                 key={category}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
                 onClick={() => setSelectedCategory(category)}
                 className={`px-6 py-3 rounded-full font-medium transition-colors ${
                   selectedCategory === category
-                    ? 'bg-black dark:bg-white text-white dark:text-black'
-                    : 'bg-gray-100 dark:bg-gray-900 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800'
+                    ? 'bg-black text-white'
+                    : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                 }`}
               >
                 {category}
-              </motion.button>
+              </button>
             ))}
           </div>
-        </motion.div>
+        </div>
 
         {/* Books Grid */}
         {filteredBooks.length > 0 ? (
-          <motion.div
-            layout
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
-          >
-            {filteredBooks.map((book, index) => (
-              <BookCard key={book.id} book={book} index={index} />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            {filteredBooks.map((book) => (
+              <BookCard key={book.id} book={book} />
             ))}
-          </motion.div>
+          </div>
         ) : (
           <div className="text-center py-20">
-            <p className="text-xl text-gray-600 dark:text-gray-400">
+            <p className="text-xl text-gray-600">
               No books found matching your criteria.
             </p>
           </div>
         )}
 
         {/* Results Count */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          className="text-center mt-12 text-gray-600 dark:text-gray-400"
-        >
+        <p className="text-center mt-12 text-gray-600">
           Showing {filteredBooks.length} book{filteredBooks.length !== 1 ? 's' : ''}
-        </motion.p>
+        </p>
       </div>
     </div>
   );
